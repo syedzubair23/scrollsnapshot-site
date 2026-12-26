@@ -305,7 +305,7 @@ const plainPages = [
     crumb: "Privacy policy",
     title: "Privacy policy",
     lead: "ScrollSnapshot captures the page you choose on your own device. Nothing you capture is sent anywhere.",
-    meta: "Last updated: 11 November 2026",
+    meta: "Last updated: 26 December 2026",
     description: "ScrollSnapshot's privacy policy: what it accesses, where your captures are stored, and what it never collects.",
   },
   {
