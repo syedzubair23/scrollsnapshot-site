@@ -3,6 +3,41 @@
 // `guide` is the slug of a feature guide (guides/content.mjs) that explains it in depth.
 export const releases = [
   {
+    version: "1.7.0",
+    date: "2026-12-28",
+    title: "Mobile simulator and 3D mockups",
+    summary: "Version 1.7 shows any page on phones, tablets and laptops at once, and puts your captures in 3D devices, as a picture or a video.",
+    highlights: "whats-new-1-7",
+    groups: [
+      {
+        name: "Added",
+        items: [
+          { title: "Mobile simulator", guide: "mobile-simulator", text: "Open a page on phones, tablets, laptops and monitors side by side, signed in as you. Scrolling and links stay in step. Check finds layout problems, Speed slows the connection, and Snap all photographs every device." },
+          { title: "Real device mockups in the simulator", guide: "simulator-mockups", text: "Run your live page inside a named phone, tablet, laptop, monitor or watch, with a working browser bar and the keyboard a phone would show." },
+          { title: "Mirror typing and clicks", guide: "simulator-sync", text: "What you type on one device is typed on the others, whole forms included. Clicks can be repeated too, and start off every time." },
+          { title: "The Studio", guide: "studio-mockups", text: "Put a capture or your own picture on a 3D device. Choose the finish, angle and background, add text, and export at App Store, Google Play, social and Web Store sizes." },
+          { title: "Live websites in a mockup", guide: "studio-live-site", text: "Open a real site on a device's screen, scroll and click inside it, cover private details, and photograph it there." },
+          { title: "Video of a mockup", guide: "studio-video", text: "Record the mockup to an MP4 while the device moves or stays still. With Pro, draw the film frame by frame, up to 4K." },
+          { title: "Store screenshot sets", guide: "store-screenshots", text: "Turn one mockup into 2 to 10 pictures at a store's exact size, with a headline on each, in one ZIP. Part of Pro, with logos, callouts and ready-made styles." },
+          { title: "ScrollSnapshot Pro", guide: "scrollsnapshot-pro", text: "An optional one-time purchase that lifts the free limits, three Studio exports a day and three devices at once, and adds the tools marked Pro. Everything from earlier versions stays free." },
+          { title: "Layers", guide: "layers-panel", text: "The editor lists every mark. Select, reorder, hide, lock or delete any of them." },
+          { title: "Capture as a phone or tablet", guide: "chosen-viewport-width", text: "With Turbo, Full page and Slices can be laid out as a named device at its own pixel density, and This screen can be taken at a chosen width." },
+          { title: "Traditional Chinese", guide: "language", text: "A Chrome set to Chinese (Taiwan) shows the whole extension in 繁體中文." },
+          { title: "Demo mode hides link addresses", guide: "demo-mode", text: "Pointing at a link shows only its site in the corner of Chrome, not the full address." },
+        ],
+      },
+      {
+        name: "Fixed",
+        items: [
+          { title: "YouTube and similar pages can be captured", guide: "full-page", text: "They were reported as empty." },
+          { title: "Demo mode switched twice in a moment", guide: "demo-mode", text: "Every page ends as your last press left it." },
+          { title: "This screen", guide: "visible-capture", text: "The picture is no longer black below a short page, and with Turbo on it no longer repeats the top of the page at the bottom." },
+          { title: "Page breaks in PDFs of very tall pages", guide: "pdf-export", text: "Breaks land between lines of text again." },
+        ],
+      },
+    ],
+  },
+  {
     version: "1.6.0",
     date: "2026-11-12",
     title: "Live blur and a cleaner page",

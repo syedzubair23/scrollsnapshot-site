@@ -34,7 +34,7 @@
         <a href="../privacy/" aria-current="page">Privacy</a>
         <a href="../support/">Support</a>
       </nav>
-      <a class="header-cta" href="https://chromewebstore.google.com/detail/scrollsnapshot/hhahcllpchhmkgmioaekblbnblodbiic" target="_blank" rel="noopener noreferrer" aria-label="View ScrollSnapshot in the Chrome Web Store, available after launch">Chrome Web Store <span aria-hidden="true">↗</span></a>
+      <a class="header-cta" href="https://chromewebstore.google.com/detail/scrollsnapshot/hhahcllpchhmkgmioaekblbnblodbiic" target="_blank" rel="noopener noreferrer" aria-label="View ScrollSnapshot in the Chrome Web Store">Chrome Web Store <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span>Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span></button>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
@@ -83,7 +83,7 @@
     you capture, save a whole page as Markdown, and let you crop, redact or annotate the result
     before you save it. Its live blur tool covers private details on the page itself, before you
     capture or share your screen, and Clean up page leaves ads, cookie banners and chat bubbles
-    out of a capture. The device lab opens a page at the size of several phones, tablets and desktops
+    out of a capture. The mobile simulator opens a page at the size of several phones, tablets and desktops
     side by side, and the Studio puts a capture, your own picture or a live website in a 3D device, to
     save as a picture or a video.
   </p>
@@ -150,12 +150,12 @@
       responsive viewport width. Chrome shows a banner across your
       browser windows for as long as this engine is attached, and dismissing that banner cancels
       the capture in progress. That's a restriction Chrome itself imposes on any extension using
-      this permission, not something ScrollSnapshot adds. The device lab uses it too, in its Exact mode
+      this permission, not something ScrollSnapshot adds. The mobile simulator uses it too, in its Exact mode
       and while you slow the devices down, only on the lab's own tabs.</td>
     </tr>
     <tr>
       <td><code>declarativeNetRequest&shy;WithHostAccess</code></td>
-      <td>Used only while you have the device lab, or a live website in the Studio, open. It removes the
+      <td>Used only while you have the mobile simulator, or a live website in the Studio, open. It removes the
       headers that stop a site from being shown inside another page, and may tell the site it is being
       visited by a phone or a tablet, only for the sites you open there and only in that tab. The rules
       are removed when you close it. Nothing is read or sent anywhere.</td>
@@ -171,7 +171,7 @@
       <td>Needed for keyboard-shortcut captures and a batch of tabs or addresses, where clicking
       the extension's icon cannot grant one-off access to every target. ScrollSnapshot doesn't
       read, monitor or transmit a page except while fulfilling a capture you started, or to do what you
-      asked with live blur, the device lab or a live website in the Studio.</td>
+      asked with live blur, the mobile simulator or a live website in the Studio.</td>
     </tr>
   </table>
 
@@ -216,7 +216,7 @@
     service, and has no way to see what you've captured, stored, or deleted. It makes three
     connections of its own, all optional: the agent connection, which talks to a server on your own
     computer and nowhere else, the check of a Pro licence key, and the loading of a Google font. The
-    last two are described below. Websites you open in the device lab or the Studio load from their own
+    last two are described below. Websites you open in the mobile simulator or the Studio load from their own
     servers, as they do in any tab.
   </p>
 

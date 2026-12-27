@@ -5,6 +5,7 @@ import { articles13 } from "./content-1-3.mjs";
 import { articles14 } from "./content-1-4.mjs";
 import { articles15 } from "./content-1-5.mjs";
 import { articles16 } from "./content-1-6.mjs";
+import { articles17 } from "./content-1-7.mjs";
 
 const baseArticles = [
   {
@@ -147,7 +148,7 @@ const baseArticles = [
     category: "Capture",
     depth: "Focused guide",
     summary: "A responsive full-page capture without resizing your window.",
-    lead: "Chosen viewport width is a Turbo option for responsive QA. It asks the page to reflow at a mobile, tablet, laptop, or custom CSS width before a Full page or Slices capture is measured.",
+    lead: "Chosen viewport width is a Turbo option for responsive QA. It asks the page to reflow at a mobile, tablet, laptop, or custom CSS width before This screen, Full page or Slices is captured. Full page and Slices can also be laid out as a named phone or tablet.",
     image: "guide-viewport-width.webp",
     imageWidth: 1600,
     imageHeight: 1000,
@@ -155,10 +156,11 @@ const baseArticles = [
     imageCaption: "Turbo on, with the page to be laid out 375 pixels wide.",
     sections: [
       { title: "Width changes the layout", paragraphs: ["A different width can move navigation, stack cards, and change the page's total height. ScrollSnapshot measures after the reflow, keeps the display's real pixel density, and clears the temporary override when the capture ends."] },
-      { title: "Where to find it", paragraphs: ["Turn Turbo on in the popup and a Viewport width dropdown appears beneath it, with Full width, mobile and tablet presets, and a Custom choice. It is available for Full page and Slices. Standard mode cannot offer it: that engine photographs the real browser window, so only Turbo's DevTools emulation can lay the page out at another width."], steps: ["Enable Chosen viewport width on the Features page if it is hidden.", "Choose Full page or Slices, turn Turbo on, then select a preset or type a custom width.", "Capture and check the result for a warning if Turbo could not apply the width."] },
+      { title: "Where to find it", paragraphs: ["Turn Turbo on in the popup and a Viewport width dropdown appears beneath it, with Full width, mobile and tablet presets, and a Custom choice. It is available for This screen, Full page and Slices. Standard mode cannot offer it: that engine photographs the real browser window, so only Turbo's DevTools emulation can lay the page out at another width."], steps: ["Enable Chosen viewport width on the Features page if it is hidden.", "Choose Full page or Slices, turn Turbo on, then select a preset or type a custom width.", "Capture and check the result for a warning if Turbo could not apply the width."] },
+      { title: "As a real phone or tablet", paragraphs: ["For Full page and Slices the menu also lists phones and tablets, such as Phone 6.3-inch, 402×874. The page is laid out as that device shows it: its size, touch, mobile layout and pixel density, so a phone with a 3× screen gives a 3× image. All of it is removed when the capture ends, and the result page says which device it was taken as.", "To see several devices at once, use the mobile simulator."] },
       { title: "Zoomed tabs come out the right size", paragraphs: ["Turbo allows for the tab's browser zoom. A tab at 125% or 150% no longer produces a magnified, shorter capture, and a chosen width comes out as asked: 375 pixels is 375 pixels, not 300."] },
     ],
-    note: "This applies only to Turbo captures of Full page and Slices. This screen, Region, and the standard engine use the actual window width. A page with live blur area or word covers is refused at a chosen width, since the covers would land in the wrong place.",
+    note: "This applies only to Turbo captures of This screen, Full page and Slices. Region and the standard engine use the actual window width. A page with live blur area or word covers is refused at a chosen width, since the covers would land in the wrong place.",
   },
   {
     slug: "start-from-scroll",
@@ -542,4 +544,4 @@ const baseArticles = [
 // Release-era guides live in their own file. Listed by area, in the order of `categories`, so the
 // directory and the numbering stay grouped; the sort is stable within an area.
 const order = ["Capture", "Edit", "Privacy", "Output", "Tools", "Settings", "Release"];
-export const articles = [...baseArticles, ...releaseArticles, ...articles13, ...articles14, ...articles15, ...articles16].sort((a, b) => order.indexOf(a.category) - order.indexOf(b.category));
+export const articles = [...baseArticles, ...releaseArticles, ...articles13, ...articles14, ...articles15, ...articles16, ...articles17].sort((a, b) => order.indexOf(a.category) - order.indexOf(b.category));

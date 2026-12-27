@@ -114,7 +114,7 @@ function header(prefix, current = "guides") {
         <a href="${prefix}privacy/"${here("privacy")}>Privacy</a>
         <a href="${prefix}support/"${here("support")}>Support</a>
       </nav>
-      <a class="header-cta" href="${store}" target="_blank" rel="noopener noreferrer" aria-label="View ScrollSnapshot in the Chrome Web Store, available after launch">Chrome Web Store <span aria-hidden="true">↗</span></a>
+      <a class="header-cta" href="${store}" target="_blank" rel="noopener noreferrer" aria-label="View ScrollSnapshot in the Chrome Web Store">Chrome Web Store <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span>Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span></button>
     </div>
     ${mobileNav([

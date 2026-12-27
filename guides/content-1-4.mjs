@@ -1,5 +1,5 @@
-// Guides for what version 1.4 added: the extension in six languages. The screenshot is a real
-// capture of the 1.4.0 build in German (assets/guide-language.webp). Claims follow the
+// Guides for what version 1.4 added: the extension in other languages. The screenshot is a real
+// capture of the 1.7.0 build in Traditional Chinese (assets/guide-language.webp). Claims follow the
 // extension's own changelog and the interface itself.
 
 export const articles14 = [
@@ -8,13 +8,13 @@ export const articles14 = [
     title: "Use ScrollSnapshot in your language",
     category: "Settings",
     depth: "Quick note",
-    summary: "English, German, Spanish, French, Japanese or Brazilian Portuguese, following Chrome.",
-    lead: "ScrollSnapshot speaks English, Deutsch, Español, Français, 日本語 and Português (Brasil). There is no language setting to find: it reads whatever language Chrome itself is using.",
+    summary: "English, German, Spanish, French, Japanese, Brazilian Portuguese or Traditional Chinese, following Chrome.",
+    lead: "ScrollSnapshot speaks English, Deutsch, Español, Français, 日本語, Português (Brasil) and 繁體中文. There is no language setting to find: it reads whatever language Chrome itself is using.",
     image: "guide-language.webp",
     imageWidth: 1600,
     imageHeight: 1000,
-    imageAlt: "The ScrollSnapshot popup in German over a web page, with Ganze Seite aufnehmen on its main button",
-    imageCaption: "The popup with Chrome set to German.",
+    imageAlt: "The ScrollSnapshot popup in Traditional Chinese over a web page",
+    imageCaption: "The popup with Chrome set to Chinese (Taiwan).",
     relatedSlugs: ["settings", "whats-new-1-4"],
     sections: [
       {
@@ -31,10 +31,10 @@ export const articles14 = [
       },
       {
         title: "Any other language",
-        paragraphs: ["Chrome set to a language ScrollSnapshot does not have shows it in English. Spanish covers every Spanish Chrome offers. Portuguese is written for Brazil, so Chrome set to Portuguese (Portugal) shows English."],
+        paragraphs: ["Chrome set to a language ScrollSnapshot does not have shows it in English. Spanish covers every Spanish Chrome offers. Portuguese is written for Brazil, so Chrome set to Portuguese (Portugal) shows English. Chinese is written for Taiwan, so Chrome set to Chinese (Simplified) shows English."],
       },
     ],
-    note: "The translations are new in 1.4. If a word reads oddly in your language, say where on the feedback page, and it will be put right in the next update. These guides are in English.",
+    note: "Traditional Chinese is new in 1.7. If a word reads oddly in your language, say where on the feedback page, and it will be put right in the next update. These guides are in English.",
   },
   {
     slug: "whats-new-1-4",
@@ -46,7 +46,7 @@ export const articles14 = [
     image: "guide-language.webp",
     imageWidth: 1600,
     imageHeight: 1000,
-    imageAlt: "The ScrollSnapshot popup in German over a web page",
+    imageAlt: "The ScrollSnapshot popup in another language over a web page",
     imageCaption: "New in 1.4: ScrollSnapshot in your language.",
     relatedSlugs: ["language", "whats-new-1-3"],
     sections: [

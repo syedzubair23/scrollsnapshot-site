@@ -144,6 +144,10 @@ export const articles16 = [
         paragraphs: ["Everything Find sensitive data looks for, on every page and frame, and every password field. A new page is covered from its first paint until its first read is done, so nothing flashes. It also hides each tab's title, so the tab strip gives nothing away."],
       },
       {
+        title: "Link addresses",
+        paragraphs: ["Pointing at a link makes Chrome show its full address in the bottom corner, which can give away a username or an order number. With demo mode on, only the site is shown there, and links still open where they should. The address bar still shows the page's own address, because Chrome does not let an extension change it: share only the tab, or use full screen, to keep it out of a recording. Switch this off under Settings → Live blur."],
+      },
+      {
         title: "Pause it here",
         paragraphs: ["Pause on this site leaves one site out until you resume it; it is listed under Settings → Live blur with Remove. Pause on this tab leaves one tab out until it closes, wherever that tab goes. Both are in the popup and in the menu beside Demo on the toolbar. Covers you placed by hand, and kept blurs, still work on a paused page."],
       },
