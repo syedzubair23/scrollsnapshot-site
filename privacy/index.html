@@ -34,7 +34,7 @@
         <a href="../privacy/" aria-current="page">Privacy</a>
         <a href="../support/">Support</a>
       </nav>
-      <a class="header-cta" href="https://chromewebstore.google.com/detail/scrollsnapshot/hhahcllpchhmkgmioaekblbnblodbiic" target="_blank" rel="noopener noreferrer" aria-label="View ScrollSnapshot in the Chrome Web Store, available after launch">Chrome Web Store <span aria-hidden="true">↗</span></a>
+      <a class="header-cta" href="https://chromewebstore.google.com/detail/scrollsnapshot/hhahcllpchhmkgmioaekblbnblodbiic" target="_blank" rel="noopener noreferrer" aria-label="View ScrollSnapshot in the Chrome Web Store">Chrome Web Store <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span>Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span></button>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
@@ -60,14 +60,16 @@
         <nav class="guide-breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a><span>/</span><span aria-current="page">Privacy policy</span></nav>
         <h1 class="reveal">Privacy policy</h1>
         <p class="guide-article-lead reveal">ScrollSnapshot captures the page you choose on your own device. Nothing you capture is sent anywhere.</p>
-        <p class="page-meta">Last updated: 11 November 2026</p>
+        <p class="page-meta">Last updated: 26 December 2026</p>
       </header>
       <div class="page-prose shell">
   <div class="tldr">
     <p><strong>In short:</strong> ScrollSnapshot captures screenshots of the page you tell it
     to, entirely on your own device. Nothing you capture, and no browsing data, is ever sent
     to us, to any server, or to any third party. There's no account, no sign-in, and no
-    tracking or analytics of any kind. If you turn on the optional agent connection, what a
+    tracking or analytics of any kind. Two optional things contact another company, and neither
+    is told anything about your captures: a <a href="#pro">Pro licence key</a> is checked with Polar,
+    which sells Pro, and a <a href="#fonts">Google font</a> you use in a mockup is loaded from Google. If you turn on the optional agent connection, what a
     coding agent asks for goes only to the agent server on your own computer; your agent may
     then send it to its AI provider, as it does with anything else you show it.</p>
   </div>
@@ -81,7 +83,9 @@
     you capture, save a whole page as Markdown, and let you crop, redact or annotate the result
     before you save it. Its live blur tool covers private details on the page itself, before you
     capture or share your screen, and Clean up page leaves ads, cookie banners and chat bubbles
-    out of a capture.
+    out of a capture. The mobile simulator opens a page at the size of several phones, tablets and desktops
+    side by side, and the Studio puts a capture, your own picture or a live website in a 3D device, to
+    save as a picture or a video.
   </p>
   <p>
     You have to trigger every one of these actions yourself, by clicking the extension's icon,
@@ -127,7 +131,8 @@
       history is on, it also keeps the number of past captures you choose. If you use the agent
       connection, it keeps its pairing secret and the screenshots you chose to send your agent.
       If you keep a live blur, it keeps the blur's rule, the sites you kept blurs on, the sites
-      where you paused demo mode, and the words and patterns you entered.
+      where you paused demo mode, and the words and patterns you entered. If you use the Studio, it
+      keeps your mockups, and if you have Pro, your licence key.
       See "Where your data is stored" below.</td>
     </tr>
     <tr>
@@ -145,7 +150,15 @@
       responsive viewport width. Chrome shows a banner across your
       browser windows for as long as this engine is attached, and dismissing that banner cancels
       the capture in progress. That's a restriction Chrome itself imposes on any extension using
-      this permission, not something ScrollSnapshot adds.</td>
+      this permission, not something ScrollSnapshot adds. The mobile simulator uses it too, in its Exact mode
+      and while you slow the devices down, only on the lab's own tabs.</td>
+    </tr>
+    <tr>
+      <td><code>declarativeNetRequest&shy;WithHostAccess</code></td>
+      <td>Used only while you have the mobile simulator, or a live website in the Studio, open. It removes the
+      headers that stop a site from being shown inside another page, and may tell the site it is being
+      visited by a phone or a tablet, only for the sites you open there and only in that tab. The rules
+      are removed when you close it. Nothing is read or sent anywhere.</td>
     </tr>
     <tr>
       <td><code>alarms</code></td>
@@ -157,7 +170,8 @@
       <td><code>&lt;all_urls&gt;</code> (host access)</td>
       <td>Needed for keyboard-shortcut captures and a batch of tabs or addresses, where clicking
       the extension's icon cannot grant one-off access to every target. ScrollSnapshot doesn't
-      read, monitor or transmit a page except while fulfilling a capture you started.</td>
+      read, monitor or transmit a page except while fulfilling a capture you started, or to do what you
+      asked with live blur, the mobile simulator or a live website in the Studio.</td>
     </tr>
   </table>
 
@@ -186,6 +200,11 @@
     where you paused demo mode, and your words and patterns are kept only on this device and are
     never synced. Whether demo mode is on lasts only until you close the browser. Your blur style,
     strength and detection choices are ordinary settings, and sync like the rest.</li>
+    <li><strong>Mockups</strong> you make in the Studio, the pictures and backgrounds you add, the
+    styles you save, and a count of the day's exports are kept only on this device and are never
+    synced.</li>
+    <li><strong>Your Pro licence key</strong>, if you have one, is kept only on this device and is never
+    synced.</li>
     <li><strong>Settings</strong> (format, engine, quality, the sites where you hid the video
     button or chose your own burst and subtitle settings, and so on) are kept in Chrome's
     <code>storage</code> API, which may sync across your own signed-in Chrome browsers the same
@@ -194,9 +213,42 @@
   </ul>
   <p>
     <strong>ScrollSnapshot has no server.</strong> It sends nothing it captures to us or to any
-    service, and has no way to see what you've captured, stored, or deleted. There's nothing for
-    us to collect, because nothing leaves your device. Its only connection of its own is the
-    optional agent connection, which talks to a server on your own computer and nowhere else.
+    service, and has no way to see what you've captured, stored, or deleted. It makes three
+    connections of its own, all optional: the agent connection, which talks to a server on your own
+    computer and nowhere else, the check of a Pro licence key, and the loading of a Google font. The
+    last two are described below. Websites you open in the mobile simulator or the Studio load from their own
+    servers, as they do in any tab.
+  </p>
+
+  <h2 id="pro">ScrollSnapshot Pro</h2>
+  <p>
+    Pro is an optional one-time purchase. It is sold by <a href="https://polar.sh">Polar</a>, the merchant
+    of record, on Polar's own page. Your payment details go to Polar and its payment provider, never to
+    ScrollSnapshot. Polar shares your name, email address, country and order with the developer, as the
+    seller, who uses them only to support your purchase and meet legal duties.
+  </p>
+  <ul>
+    <li><strong>What the extension sends.</strong> When you enter your licence key, ScrollSnapshot sends
+    Polar the key and the name of your operating system (for example, "win"), so you can tell your
+    computers apart in Polar's customer portal. It asks Polar whether the key is still valid at most once
+    a day, when you open a page that has Pro features, and tells Polar when you remove the key from a
+    computer. As with any connection, Polar sees your IP address.</li>
+    <li><strong>What it never sends.</strong> Nothing about your captures, your mockups, the pages you
+    visit or how you use ScrollSnapshot.</li>
+    <li><strong>If you don't have Pro,</strong> the extension never contacts Polar. The free version's daily
+    export count is kept only on your device.</li>
+  </ul>
+  <p>
+    Polar's handling of your purchase is covered by
+    <a href="https://polar.sh/legal/privacy-policy">Polar's privacy policy</a>.
+  </p>
+
+  <h2 id="fonts">Google fonts in the Studio</h2>
+  <p>
+    Text on a mockup can use one of a few Google fonts, or your system's own font. When you add text, or
+    open a mockup that uses a Google font, the Studio loads that font from <code>fonts.googleapis.com</code>
+    and <code>fonts.gstatic.com</code>. Google receives what any web request carries, such as your IP address
+    and browser version, and no cookies. It is not sent your text or anything about your captures.
   </p>
 
   <h2>Live blur</h2>
@@ -247,8 +299,9 @@
   <p>
     ScrollSnapshot's use of information received from Chrome APIs complies with the Chrome Web
     Store User Data Policy, including its Limited Use requirements. Data is used only to provide
-    the screenshot and local organization features you request. It is not sold or transferred
-    to third parties, used for advertising, used for creditworthiness or lending, or used for
+    the screenshot, mockup and local organization features you request. It is not sold. The one thing
+    transferred to a third party is a Pro licence key, to Polar, to provide the Pro features you bought.
+    Data is not used for advertising, used for creditworthiness or lending, or used for
     any purpose unrelated to ScrollSnapshot's single purpose. No human reads your captures;
     processing is automated and local to your device.
   </p>
@@ -256,15 +309,16 @@
   <h2>Accounts, analytics and third parties</h2>
   <p>
     ScrollSnapshot has no account system, no sign-in, and collects no analytics, telemetry, or
-    usage statistics. It doesn't use any third-party service, SDK, or advertising network of any
-    kind.
+    usage statistics. It includes no third-party SDK or advertising network. The only outside services
+    it contacts are Polar, if you enter a Pro licence key, and Google Fonts, if you use a Google font in a
+    mockup.
   </p>
 
   <h2>Children's privacy</h2>
   <p>
     ScrollSnapshot is a general-purpose developer and productivity tool. It isn't directed at
-    children. The developer does not receive personal data or captured content from anyone,
-    including children.
+    children. The developer never receives captured content from anyone, and receives personal data
+    only from people who buy Pro, write in, or send a form on this site.
   </p>
 
   <h2>Changes to this policy</h2>
